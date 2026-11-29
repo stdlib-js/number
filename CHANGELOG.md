@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
 ### Features
 
+-   [`51b0022`](https://github.com/stdlib-js/stdlib/commit/51b0022035ba408bf73c8b56a2e49c99810ccd13) - add `words` and `strided` methods in `uint64/base/assert/is-equal` [(#16318)](https://github.com/stdlib-js/stdlib/pull/16318)
 -   [`4b0f1ac`](https://github.com/stdlib-js/stdlib/commit/4b0f1ac8f2d212d69b6012b7dc314b14da45cc36) - add `number/int32/base/signbit` [(#14982)](https://github.com/stdlib-js/stdlib/pull/14982)
 -   [`c96ecd5`](https://github.com/stdlib-js/stdlib/commit/c96ecd5279cb1fc71be652ff478d7b1ff459395b) - add `number/int64/base/number2words` [(#15475)](https://github.com/stdlib-js/stdlib/pull/15475)
 -   [`02db01b`](https://github.com/stdlib-js/stdlib/commit/02db01b365ea04f74545222257fc951c6a53b529) - add C implementation to `number/float64/base/assert/is-almost-same-value` [(#15076)](https://github.com/stdlib-js/stdlib/pull/15076)
@@ -73,6 +74,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`51b0022`](https://github.com/stdlib-js/stdlib/commit/51b0022035ba408bf73c8b56a2e49c99810ccd13) - **feat:** add `words` and `strided` methods in `uint64/base/assert/is-equal` [(#16318)](https://github.com/stdlib-js/stdlib/pull/16318) _(by Abdul Kaium, Athan Reines)_
 -   [`112fc33`](https://github.com/stdlib-js/stdlib/commit/112fc33db3438b8a858d0c08d35fbfb38c938d7a) - **refactor:** use `constants/float64/nan` in `number/float64/base/ulp-difference` [(#16786)](https://github.com/stdlib-js/stdlib/pull/16786) _(by Aditya Kumar)_
 -   [`2da1434`](https://github.com/stdlib-js/stdlib/commit/2da143418ec24d8154f5dd58974647b78528aea6) - **style:** resolve lint errors [(#16183)](https://github.com/stdlib-js/stdlib/pull/16183) _(by Kratos, Athan Reines)_
 -   [`c62ed72`](https://github.com/stdlib-js/stdlib/commit/c62ed729d0d2b0d68991fe599931b10896b7be63) - **docs:** clean-up [(#16728)](https://github.com/stdlib-js/stdlib/pull/16728) _(by Philipp Burckhardt)_
