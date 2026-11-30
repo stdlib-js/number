@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-11-30)
 
 <section class="features">
 
@@ -74,6 +74,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`ab42bda`](https://github.com/stdlib-js/stdlib/commit/ab42bdaecd44cfdd0d1a4342b6e1b8340d882fb7) - **docs:** fix variable redeclaration [(#16991)](https://github.com/stdlib-js/stdlib/pull/16991) _(by Philipp Burckhardt)_
 -   [`51b0022`](https://github.com/stdlib-js/stdlib/commit/51b0022035ba408bf73c8b56a2e49c99810ccd13) - **feat:** add `words` and `strided` methods in `uint64/base/assert/is-equal` [(#16318)](https://github.com/stdlib-js/stdlib/pull/16318) _(by Abdul Kaium, Athan Reines)_
 -   [`112fc33`](https://github.com/stdlib-js/stdlib/commit/112fc33db3438b8a858d0c08d35fbfb38c938d7a) - **refactor:** use `constants/float64/nan` in `number/float64/base/ulp-difference` [(#16786)](https://github.com/stdlib-js/stdlib/pull/16786) _(by Aditya Kumar)_
 -   [`2da1434`](https://github.com/stdlib-js/stdlib/commit/2da143418ec24d8154f5dd58974647b78528aea6) - **style:** resolve lint errors [(#16183)](https://github.com/stdlib-js/stdlib/pull/16183) _(by Kratos, Athan Reines)_
