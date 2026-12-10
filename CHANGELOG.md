@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`daa42e7`](https://github.com/stdlib-js/stdlib/commit/daa42e787e8ee12bfdc03869edaef0e1d861c1e5) - add `number/int64/base/mul` [(#16584)](https://github.com/stdlib-js/stdlib/pull/16584)
 -   [`0a44dbd`](https://github.com/stdlib-js/stdlib/commit/0a44dbde126816e0fe4de11ff353dfcd00150f2a) - add `number/int64/base/add` [(#16571)](https://github.com/stdlib-js/stdlib/pull/16571)
 -   [`029d238`](https://github.com/stdlib-js/stdlib/commit/029d23860736c28da0d1b25f7532eb26f4147356) - add `number/uint64/base/and` [(#16509)](https://github.com/stdlib-js/stdlib/pull/16509)
 -   [`89c5d91`](https://github.com/stdlib-js/stdlib/commit/89c5d9103d5c4dd54f4c4d772ccdeca9b685ca4e) - add `number/uint64/base/or` [(#16513)](https://github.com/stdlib-js/stdlib/pull/16513)
@@ -77,6 +78,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`daa42e7`](https://github.com/stdlib-js/stdlib/commit/daa42e787e8ee12bfdc03869edaef0e1d861c1e5) - **feat:** add `number/int64/base/mul` [(#16584)](https://github.com/stdlib-js/stdlib/pull/16584) _(by Abdul Kaium)_
 -   [`0a44dbd`](https://github.com/stdlib-js/stdlib/commit/0a44dbde126816e0fe4de11ff353dfcd00150f2a) - **feat:** add `number/int64/base/add` [(#16571)](https://github.com/stdlib-js/stdlib/pull/16571) _(by Abdul Kaium)_
 -   [`ea329fa`](https://github.com/stdlib-js/stdlib/commit/ea329fafdd83365f2c6949f1d8cde5a4900915e2) - **refactor:** decouple `number/uint64/ctor` from `array/dtype` [(#17055)](https://github.com/stdlib-js/stdlib/pull/17055) _(by Abdul Kaium)_
 -   [`029d238`](https://github.com/stdlib-js/stdlib/commit/029d23860736c28da0d1b25f7532eb26f4147356) - **feat:** add `number/uint64/base/and` [(#16509)](https://github.com/stdlib-js/stdlib/pull/16509) _(by Abdul Kaium, Athan Reines)_
