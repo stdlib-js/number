@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`029d238`](https://github.com/stdlib-js/stdlib/commit/029d23860736c28da0d1b25f7532eb26f4147356) - add `number/uint64/base/and` [(#16509)](https://github.com/stdlib-js/stdlib/pull/16509)
 -   [`89c5d91`](https://github.com/stdlib-js/stdlib/commit/89c5d9103d5c4dd54f4c4d772ccdeca9b685ca4e) - add `number/uint64/base/or` [(#16513)](https://github.com/stdlib-js/stdlib/pull/16513)
 -   [`51b0022`](https://github.com/stdlib-js/stdlib/commit/51b0022035ba408bf73c8b56a2e49c99810ccd13) - add `words` and `strided` methods in `uint64/base/assert/is-equal` [(#16318)](https://github.com/stdlib-js/stdlib/pull/16318)
 -   [`4b0f1ac`](https://github.com/stdlib-js/stdlib/commit/4b0f1ac8f2d212d69b6012b7dc314b14da45cc36) - add `number/int32/base/signbit` [(#14982)](https://github.com/stdlib-js/stdlib/pull/14982)
@@ -75,6 +76,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`029d238`](https://github.com/stdlib-js/stdlib/commit/029d23860736c28da0d1b25f7532eb26f4147356) - **feat:** add `number/uint64/base/and` [(#16509)](https://github.com/stdlib-js/stdlib/pull/16509) _(by Abdul Kaium, Athan Reines)_
 -   [`89c5d91`](https://github.com/stdlib-js/stdlib/commit/89c5d9103d5c4dd54f4c4d772ccdeca9b685ca4e) - **feat:** add `number/uint64/base/or` [(#16513)](https://github.com/stdlib-js/stdlib/pull/16513) _(by Abdul Kaium)_
 -   [`ab42bda`](https://github.com/stdlib-js/stdlib/commit/ab42bdaecd44cfdd0d1a4342b6e1b8340d882fb7) - **docs:** fix variable redeclaration [(#16991)](https://github.com/stdlib-js/stdlib/pull/16991) _(by Philipp Burckhardt)_
 -   [`51b0022`](https://github.com/stdlib-js/stdlib/commit/51b0022035ba408bf73c8b56a2e49c99810ccd13) - **feat:** add `words` and `strided` methods in `uint64/base/assert/is-equal` [(#16318)](https://github.com/stdlib-js/stdlib/pull/16318) _(by Abdul Kaium, Athan Reines)_
