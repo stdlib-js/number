@@ -76,6 +76,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`ea329fa`](https://github.com/stdlib-js/stdlib/commit/ea329fafdd83365f2c6949f1d8cde5a4900915e2) - **refactor:** decouple `number/uint64/ctor` from `array/dtype` [(#17055)](https://github.com/stdlib-js/stdlib/pull/17055) _(by Abdul Kaium)_
 -   [`029d238`](https://github.com/stdlib-js/stdlib/commit/029d23860736c28da0d1b25f7532eb26f4147356) - **feat:** add `number/uint64/base/and` [(#16509)](https://github.com/stdlib-js/stdlib/pull/16509) _(by Abdul Kaium, Athan Reines)_
 -   [`89c5d91`](https://github.com/stdlib-js/stdlib/commit/89c5d9103d5c4dd54f4c4d772ccdeca9b685ca4e) - **feat:** add `number/uint64/base/or` [(#16513)](https://github.com/stdlib-js/stdlib/pull/16513) _(by Abdul Kaium)_
 -   [`ab42bda`](https://github.com/stdlib-js/stdlib/commit/ab42bdaecd44cfdd0d1a4342b6e1b8340d882fb7) - **docs:** fix variable redeclaration [(#16991)](https://github.com/stdlib-js/stdlib/pull/16991) _(by Philipp Burckhardt)_
