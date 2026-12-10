@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`d38f809`](https://github.com/stdlib-js/stdlib/commit/d38f8099c2e6669c570f92621c04615efe1626aa) - add `number/uint64/base/assert/is-greater-than` [(#17013)](https://github.com/stdlib-js/stdlib/pull/17013)
 -   [`b1fd126`](https://github.com/stdlib-js/stdlib/commit/b1fd126a04d70da8fa1478c402e25a2810087543) - add `number/uint64/base/sub` [(#16512)](https://github.com/stdlib-js/stdlib/pull/16512)
 -   [`daa42e7`](https://github.com/stdlib-js/stdlib/commit/daa42e787e8ee12bfdc03869edaef0e1d861c1e5) - add `number/int64/base/mul` [(#16584)](https://github.com/stdlib-js/stdlib/pull/16584)
 -   [`0a44dbd`](https://github.com/stdlib-js/stdlib/commit/0a44dbde126816e0fe4de11ff353dfcd00150f2a) - add `number/int64/base/add` [(#16571)](https://github.com/stdlib-js/stdlib/pull/16571)
@@ -79,6 +80,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`d38f809`](https://github.com/stdlib-js/stdlib/commit/d38f8099c2e6669c570f92621c04615efe1626aa) - **feat:** add `number/uint64/base/assert/is-greater-than` [(#17013)](https://github.com/stdlib-js/stdlib/pull/17013) _(by Abdul Kaium, Athan Reines)_
 -   [`b1fd126`](https://github.com/stdlib-js/stdlib/commit/b1fd126a04d70da8fa1478c402e25a2810087543) - **feat:** add `number/uint64/base/sub` [(#16512)](https://github.com/stdlib-js/stdlib/pull/16512) _(by Abdul Kaium)_
 -   [`daa42e7`](https://github.com/stdlib-js/stdlib/commit/daa42e787e8ee12bfdc03869edaef0e1d861c1e5) - **feat:** add `number/int64/base/mul` [(#16584)](https://github.com/stdlib-js/stdlib/pull/16584) _(by Abdul Kaium)_
 -   [`0a44dbd`](https://github.com/stdlib-js/stdlib/commit/0a44dbde126816e0fe4de11ff353dfcd00150f2a) - **feat:** add `number/int64/base/add` [(#16571)](https://github.com/stdlib-js/stdlib/pull/16571) _(by Abdul Kaium)_
