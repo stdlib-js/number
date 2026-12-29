@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -80,6 +80,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`0b3b4c1`](https://github.com/stdlib-js/stdlib/commit/0b3b4c113a9db931448afdd31f343e74f8b7beea) - **refactor:** decouple `number/int64/ctor` from `array/dtype` [(#17549)](https://github.com/stdlib-js/stdlib/pull/17549) _(by Abdul Kaium)_
 -   [`d38f809`](https://github.com/stdlib-js/stdlib/commit/d38f8099c2e6669c570f92621c04615efe1626aa) - **feat:** add `number/uint64/base/assert/is-greater-than` [(#17013)](https://github.com/stdlib-js/stdlib/pull/17013) _(by Abdul Kaium, Athan Reines)_
 -   [`b1fd126`](https://github.com/stdlib-js/stdlib/commit/b1fd126a04d70da8fa1478c402e25a2810087543) - **feat:** add `number/uint64/base/sub` [(#16512)](https://github.com/stdlib-js/stdlib/pull/16512) _(by Abdul Kaium)_
@@ -191,9 +192,10 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 12 people contributed to this release. Thank you to the following contributors:
+A total of 13 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
+-   Abhay Siri A M
 -   Aditya Kumar
 -   Athan Reines
 -   Divit Jain
