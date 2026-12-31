@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-31)
 
 <section class="features">
 
@@ -54,6 +54,7 @@
 
 ### Bug Fixes
 
+-   [`331d013`](https://github.com/stdlib-js/stdlib/commit/331d013be4408c73b6368d27a6e98300689f8630) - correctly round subnormals in `number/float16/base/to-word` [(#16511)](https://github.com/stdlib-js/stdlib/pull/16511)
 -   [`ed84323`](https://github.com/stdlib-js/stdlib/commit/ed843233c858761842415c563e97928c8045bd67) - support full 64-bit integer range for number inputs in `int64/ctor` [(#15477)](https://github.com/stdlib-js/stdlib/pull/15477)
 -   [`93dfa49`](https://github.com/stdlib-js/stdlib/commit/93dfa499833451d2f532baa092678a109603abc0) - support full 64-bit integer range for number inputs in `uint64/ctor` [(#15476)](https://github.com/stdlib-js/stdlib/pull/15476)
 -   [`6a1979f`](https://github.com/stdlib-js/stdlib/commit/6a1979f5cc9810adfe208e3077a4b2f81f255fb4) - ensure `stdlib_float16_bits_t` is defined for all `stdlib_float16_t` type definitions [(#13162)](https://github.com/stdlib-js/stdlib/pull/13162)
@@ -66,9 +67,9 @@
 
 ### Closed Issues
 
-A total of 3 issues were closed in this release:
+A total of 4 issues were closed in this release:
 
-[#13147](https://github.com/stdlib-js/stdlib/issues/13147), [#13275](https://github.com/stdlib-js/stdlib/issues/13275), [#16182](https://github.com/stdlib-js/stdlib/issues/16182)
+[#13147](https://github.com/stdlib-js/stdlib/issues/13147), [#13275](https://github.com/stdlib-js/stdlib/issues/13275), [#16182](https://github.com/stdlib-js/stdlib/issues/16182), [#16510](https://github.com/stdlib-js/stdlib/issues/16510)
 
 </section>
 
@@ -80,6 +81,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`331d013`](https://github.com/stdlib-js/stdlib/commit/331d013be4408c73b6368d27a6e98300689f8630) - **fix:** correctly round subnormals in `number/float16/base/to-word` [(#16511)](https://github.com/stdlib-js/stdlib/pull/16511) _(by harsh-thakkar7)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`0b3b4c1`](https://github.com/stdlib-js/stdlib/commit/0b3b4c113a9db931448afdd31f343e74f8b7beea) - **refactor:** decouple `number/int64/ctor` from `array/dtype` [(#17549)](https://github.com/stdlib-js/stdlib/pull/17549) _(by Abdul Kaium)_
 -   [`d38f809`](https://github.com/stdlib-js/stdlib/commit/d38f8099c2e6669c570f92621c04615efe1626aa) - **feat:** add `number/uint64/base/assert/is-greater-than` [(#17013)](https://github.com/stdlib-js/stdlib/pull/17013) _(by Abdul Kaium, Athan Reines)_
@@ -192,7 +194,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 13 people contributed to this release. Thank you to the following contributors:
+A total of 14 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Abhay Siri A M
@@ -207,6 +209,7 @@ A total of 13 people contributed to this release. Thank you to the following con
 -   Sathwik Vemula
 -   Ujjwal Verma
 -   fiboNacci1163
+-   harsh-thakkar7
 
 </section>
 
